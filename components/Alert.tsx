@@ -12,15 +12,16 @@ export default function Alert({ success, message }: AlertProps) {
     <XCircleIcon className="h-5 w-5 text-red-400" />
   )
 
-  const color = success ? 'green' : 'red'
+  const backgroundColor = success ? 'bg-green-50' : 'bg-red-50'
+  const textColor = success ? 'text-green-800' : 'text-red-800'
 
   return (
     <div className={message ? 'block' : 'hidden'}>
-      <div className={`mb-6 rounded-md bg-${color}-50 p-4`}>
+      <div className={`mb-6 rounded-md ${backgroundColor} p-4`}>
         <div className="flex">
           <div className="flex-shrink-0">{icon}</div>
           <div className="ml-3">
-            <p className={`text-sm font-medium text-${color}-800`}>{message}</p>
+            <p className={`text-sm font-medium ${textColor}`}>{message}</p>
           </div>
         </div>
       </div>
