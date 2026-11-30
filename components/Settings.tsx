@@ -48,15 +48,12 @@ export default function Settings(props: SettingsProps) {
         </aside>
 
         <div className="space-y-6 sm:px-6 lg:px-0 lg:col-span-9">
-          <section aria-labelledby="payment-details-heading">
+          <section aria-labelledby="sso-heading">
             <form onSubmit={(e) => props.onSubmit('sso', e)}>
               <div className="shadow sm:rounded-md sm:overflow-hidden">
                 <div className="bg-white py-6 px-4 sm:p-6">
                   <div>
-                    <h2
-                      id="payment-details-heading"
-                      className="text-lg leading-6 font-medium text-gray-900"
-                    >
+                    <h2 id="sso-heading" className="text-lg leading-6 font-medium text-gray-900">
                       Single Sign-On
                     </h2>
                     <p className="mt-1 text-sm text-gray-500">
@@ -76,15 +73,12 @@ export default function Settings(props: SettingsProps) {
             </form>
           </section>
 
-          <section aria-labelledby="payment-details-heading">
+          <section aria-labelledby="dsync-heading">
             <form onSubmit={(e) => props.onSubmit('dsync', e)}>
               <div className="shadow sm:rounded-md sm:overflow-hidden">
                 <div className="bg-white py-6 px-4 sm:p-6">
                   <div>
-                    <h2
-                      id="payment-details-heading"
-                      className="text-lg leading-6 font-medium text-gray-900"
-                    >
+                    <h2 id="dsync-heading" className="text-lg leading-6 font-medium text-gray-900">
                       Directory Sync
                     </h2>
                     <p className="mt-1 text-sm text-gray-500">
@@ -104,13 +98,13 @@ export default function Settings(props: SettingsProps) {
             </form>
           </section>
 
-          <section aria-labelledby="payment-details-heading">
+          <section aria-labelledby="audit-logs-heading">
             <form onSubmit={(e) => props.onSubmit('audit_logs', e)}>
               <div className="shadow sm:rounded-md sm:overflow-hidden">
                 <div className="bg-white py-6 px-4 sm:p-6">
                   <div>
                     <h2
-                      id="payment-details-heading"
+                      id="audit-logs-heading"
                       className="text-lg leading-6 font-medium text-gray-900"
                     >
                       Audit Logs
@@ -132,13 +126,13 @@ export default function Settings(props: SettingsProps) {
             </form>
           </section>
 
-          <section aria-labelledby="payment-details-heading">
+          <section aria-labelledby="domain-verification-heading">
             <form onSubmit={(e) => props.onSubmit('domain_verification', e)}>
               <div className="shadow sm:rounded-md sm:overflow-hidden">
                 <div className="bg-white py-6 px-4 sm:p-6">
                   <div>
                     <h2
-                      id="payment-details-heading"
+                      id="domain-verification-heading"
                       className="text-lg leading-6 font-medium text-gray-900"
                     >
                       Domain Verification
