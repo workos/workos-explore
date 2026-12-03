@@ -1,4 +1,5 @@
 import { Cog6ToothIcon, UserCircleIcon } from '@heroicons/react/24/outline'
+import Alert from './Alert'
 
 type Intent = 'sso' | 'dsync' | 'audit_logs' | 'domain_verification'
 
@@ -48,6 +49,12 @@ export default function Settings(props: SettingsProps) {
         </aside>
 
         <div className="space-y-6 sm:px-6 lg:px-0 lg:col-span-9">
+          {props.message && (
+            <div role="alert">
+              <Alert success={props.success} message={props.message} />
+            </div>
+          )}
+
           <section aria-labelledby="payment-details-heading">
             <form onSubmit={(e) => props.onSubmit('sso', e)}>
               <div className="shadow sm:rounded-md sm:overflow-hidden">
